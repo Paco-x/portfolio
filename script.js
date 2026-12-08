@@ -49,6 +49,15 @@ document.addEventListener('DOMContentLoaded', () => {
   let currentScroll = 0;
 
   if (hero && shapes.length > 0 && window.matchMedia('(pointer: fine)').matches) {
+    // Mémorise les coordonnées d'origine de chaque forme
+    shapes.forEach((shape) => {
+      const match = shape.getAttribute('transform')?.match(/translate\(([-\d.]+),\s*([-\d.]+)\)/);
+      if (match) {
+        shape.dataset.origX = match[1];
+        shape.dataset.origY = match[2];
+      }
+    });
+
     hero.addEventListener('mousemove', (e) => {
       const rect = hero.getBoundingClientRect();
       mouseX = e.clientX - rect.left - rect.width / 2;
@@ -68,19 +77,15 @@ document.addEventListener('DOMContentLoaded', () => {
     function updateShapes() {
       shapes.forEach((shape) => {
         const speed = parseFloat(shape.dataset.speed || '0.03');
-        const baseTransform = shape.getAttribute('transform');
-        // Extrait la position translate(x, y) d'origine définie dans le SVG
-        const match = baseTransform.match(/translate\(([-\d.]+),\s*([-\d.]+)\)/);
-        if (!match) return;
+        const origX = parseFloat(shape.dataset.origX || '0');
+        const origY = parseFloat(shape.dataset.origY || '0');
 
-        const baseX = parseFloat(match[1]);
-        const baseY = parseFloat(match[2]);
         const offsetX = mouseX * speed;
         const offsetY = mouseY * speed - currentScroll * Math.abs(speed) * 1.8;
 
         shape.setAttribute(
           'transform',
-          `translate(${(baseX + offsetX).toFixed(1)}, ${(baseY + offsetY).toFixed(1)})`
+          `translate(${(origX + offsetX).toFixed(1)}, ${(origY + offsetY).toFixed(1)})`
         );
       });
     }
