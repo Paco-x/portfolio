@@ -1,159 +1,470 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#146ef5">
-<title>Lorano — Création de sites web et automatisations pour PME</title>
-<meta name="description" content="Lorano code votre site web sur mesure et automatise devis, réservations et relances. Vous ne touchez à rien. Appel gratuit de 30 minutes.">
-<link rel="canonical" href="https://lorano.fr/">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Lorano — Sites web sur mesure et automatisations">
-<meta property="og:description" content="Un site qui amène des clients, des automatisations qui les prennent en charge.">
-<meta property="og:url" content="https://lorano.fr/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23146ef5'/%3E%3Ctext x='32' y='46' font-size='38' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'%3EL%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Lorano","url":"https://lorano.fr","email":"contact@lorano.fr","areaServed":"FR","description":"Création de sites web sur mesure et automatisations pour petites entreprises."}</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FBF8F3">
+  <title>Lorano — Studio Web &amp; Automatisations sur mesure</title>
+  <meta name="description" content="Lorano conçoit votre site web sur mesure et automatise vos devis, réservations et relances. Appel découverte gratuit de 30 minutes.">
+  <link rel="canonical" href="https://lorano.fr/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%2318181B'/%3E%3Ccircle cx='22' cy='22' r='6' fill='%23B8D358'/%3E%3Ctext x='34' y='46' font-size='34' font-family='Plus Jakarta Sans,sans-serif' font-weight='800' text-anchor='middle' fill='%23FBF8F3'%3EL%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<a class="skip" href="#main">Aller au contenu</a>
-<header class="top" id="top">
-  <div class="wrap bar">
-    <a class="brand" href="#top" aria-label="Lorano, accueil"><span class="mk">L</span>Lorano</a>
-    <nav aria-label="Navigation principale"><a href="#services">Services</a><a href="#projets">Projets</a><a href="#methode">Méthode</a><a href="#faq">Questions</a></nav>
-    <a class="btn btn-sm" href="#contact">Réserver un appel</a>
-  </div>
-</header>
 
-<main id="main">
-  <section class="wrap hero">
-    <h1>Un site qui vous amène des clients. Des automatisations qui s’en occupent.</h1>
-    <div class="hero-side">
-      <p class="lead">Lorano code votre site sur mesure puis automatise ce qui vous prend du temps : devis, réservations, relances. Vous ne touchez à rien.</p>
-      <div class="actions"><a class="btn" href="#contact">Réserver un appel gratuit</a><a class="btn btn-out" href="#projets">Voir des projets</a></div>
-      <p class="small">30 minutes, sans engagement. Vous repartez avec un plan d’action.</p>
+  <!-- Navigation épurée façon Craft.io / Bixoko -->
+  <header class="navbar" id="top">
+    <div class="nav-inner">
+      <a href="#top" class="logo" aria-label="Lorano Accueil">
+        <span class="logo-flower" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="26" height="26">
+            <g fill="#B8D358">
+              <circle cx="16" cy="6" r="4.5"/>
+              <circle cx="24.6" cy="11" r="4.5"/>
+              <circle cx="24.6" cy="21" r="4.5"/>
+              <circle cx="16" cy="26" r="4.5"/>
+              <circle cx="7.4" cy="21" r="4.5"/>
+              <circle cx="7.4" cy="11" r="4.5"/>
+            </g>
+            <circle cx="16" cy="16" r="3.5" fill="#FBF8F3"/>
+          </svg>
+        </span>
+        <span>LORANO</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigation principale">
+        <a href="#services">Expertises</a>
+        <a href="#projets">Réalisations</a>
+        <a href="#methode">Méthode</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#projets" class="btn-ghost">Nos projets</a>
+        <a href="#contact" class="btn-pill">Lancer mon projet</a>
+      </div>
+
+      <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
     </div>
-  </section>
+  </header>
 
-  <div class="wrap">
-    <div class="stage" role="img" aria-label="Exemple : un site vitrine et l’automatisation qui traite une demande de devis">
-      <div class="browser" aria-hidden="true">
-        <div class="bb"><i></i><i></i><i></i><span>atelier-lumiere.fr</span></div>
-        <div class="pg">
-          <div class="pn"><b>Atelier Lumière</b><s></s><s></s><s></s><em>Devis</em></div>
-          <div class="ph"><h3>Menuiserie sur mesure</h3><p>Meubles, escaliers et agencements fabriqués dans notre atelier.</p><em>Demander un devis</em></div>
-          <div class="pgal"><i></i><i></i><i></i></div>
+  <!-- Menu Mobile -->
+  <div class="mobile-drawer" id="drawer" aria-hidden="true">
+    <a href="#services">Expertises</a>
+    <a href="#projets">Réalisations</a>
+    <a href="#methode">Méthode</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact" class="btn-pill">Réserver un appel</a>
+  </div>
+
+  <main>
+    <!-- HERO SECTION (Inspiration directe Craft.io / Bixoko) -->
+    <section class="hero" id="hero">
+      <!-- Grille subtile en arrière-plan -->
+      <div class="hero-grid" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <!-- Badges outils -->
+        <div class="hero-badges reveal-up" style="--d:0s">
+          <span class="badge-pill">
+            <span class="dot dot-orange"></span> Web Design
+          </span>
+          <span class="badge-plus">+</span>
+          <span class="badge-pill">
+            <span class="dot dot-purple"></span> Automatisations
+          </span>
+        </div>
+
+        <!-- Titre central massif avec soulignement SVG et étincelles -->
+        <h1 class="hero-title reveal-up" style="--d:0.12s">
+          <span class="sparkle sparkle-left" aria-hidden="true">
+            <svg viewBox="0 0 28 28" width="26" height="26"><path d="M14 2C14 9 19 14 26 14C19 14 14 19 14 26C14 19 9 14 2 14C9 14 14 9 14 2Z" fill="none" stroke="#E07A5F" stroke-width="2" stroke-linejoin="round"/></svg>
+          </span>
+          Votre site web, en
+          <span class="highlight-word">
+            mouvement.
+            <svg class="hand-underline" viewBox="0 0 260 22" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M4 12 C75 4, 185 3, 256 9" stroke="#8B7CFF" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+              <path d="M45 18 C110 13, 190 12, 238 16" stroke="#8B7CFF" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.75"/>
+            </svg>
+          </span>
+          <span class="sparkle sparkle-right" aria-hidden="true">
+            <svg viewBox="0 0 28 28" width="24" height="24"><path d="M14 2C14 9 19 14 26 14C19 14 14 19 14 26C14 19 9 14 2 14C9 14 14 9 14 2Z" fill="none" stroke="#B8D358" stroke-width="2.2" stroke-linejoin="round"/></svg>
+          </span>
+        </h1>
+
+        <p class="hero-sub reveal-up" style="--d:0.24s">
+          Lorano code votre site sur mesure et connecte vos automatisations (devis, réservations, relances) pour transformer chaque visiteur en client.
+        </p>
+
+        <div class="hero-cta reveal-up" style="--d:0.35s">
+          <a href="#contact" class="btn-pill btn-lg">Réserver un appel gratuit</a>
+          <span class="hero-note">30 min · Sans engagement · Plan d'action offert</span>
         </div>
       </div>
-      <div class="toast" aria-hidden="true"><span class="pls"></span><div><b>Nouvelle demande de devis</b><small>Cuisine sur mesure · à l’instant</small></div></div>
-      <div class="flowcard" aria-hidden="true">
-        <div class="fh"><b>Automatisation</b><span class="live"><i></i>Active</span></div>
-        <ol>
-          <li style="--i:0"><span class="ck"><svg viewBox="0 0 24 24"><path d="M5 12.5 10 17.5 19 7"/></svg></span>Formulaire reçu</li>
-          <li style="--i:1"><span class="ck"><svg viewBox="0 0 24 24"><path d="M5 12.5 10 17.5 19 7"/></svg></span>Fiche client créée</li>
-          <li style="--i:2"><span class="ck"><svg viewBox="0 0 24 24"><path d="M5 12.5 10 17.5 19 7"/></svg></span>E-mail de confirmation</li>
-          <li style="--i:3"><span class="ck"><svg viewBox="0 0 24 24"><path d="M5 12.5 10 17.5 19 7"/></svg></span>Rappel dans l’agenda</li>
-        </ol>
+
+      <!-- Scène d'objets 3D pastel flottants (SVG volumétriques interactifs) -->
+      <div class="shapes-stage" id="shapesStage" aria-hidden="true">
+        <svg class="shapes-svg" viewBox="0 0 1440 520" preserveAspectRatio="xMidYMax slice">
+          <defs>
+            <!-- Dégradés 3D Mat / Claymorphism -->
+            <radialGradient id="clayPurple" cx="35%" cy="30%" r="70%">
+              <stop offset="0%" stop-color="#B9ACFF"/>
+              <stop offset="60%" stop-color="#8A76F9"/>
+              <stop offset="100%" stop-color="#5B46D6"/>
+            </radialGradient>
+            <radialGradient id="clayBlue" cx="30%" cy="25%" r="75%">
+              <stop offset="0%" stop-color="#A8CBFF"/>
+              <stop offset="65%" stop-color="#6FA3F7"/>
+              <stop offset="100%" stop-color="#4376CC"/>
+            </radialGradient>
+            <radialGradient id="clayYellow" cx="35%" cy="25%" r="70%">
+              <stop offset="0%" stop-color="#FFE082"/>
+              <stop offset="65%" stop-color="#F7B948"/>
+              <stop offset="100%" stop-color="#D48817"/>
+            </radialGradient>
+            <radialGradient id="clayPink" cx="35%" cy="25%" r="70%">
+              <stop offset="0%" stop-color="#F49DB6"/>
+              <stop offset="65%" stop-color="#DC6B8E"/>
+              <stop offset="100%" stop-color="#A63F60"/>
+            </radialGradient>
+            <radialGradient id="clayMint" cx="35%" cy="25%" r="70%">
+              <stop offset="0%" stop-color="#BCE3C8"/>
+              <stop offset="65%" stop-color="#87C39B"/>
+              <stop offset="100%" stop-color="#529168"/>
+            </radialGradient>
+            <radialGradient id="clayLime" cx="35%" cy="25%" r="70%">
+              <stop offset="0%" stop-color="#D9EC8A"/>
+              <stop offset="65%" stop-color="#B1CE4B"/>
+              <stop offset="100%" stop-color="#7D9922"/>
+            </radialGradient>
+            <radialGradient id="clayCoral" cx="35%" cy="25%" r="70%">
+              <stop offset="0%" stop-color="#F59B7E"/>
+              <stop offset="65%" stop-color="#DF6D4B"/>
+              <stop offset="100%" stop-color="#A84325"/>
+            </radialGradient>
+            <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+              <feDropShadow dx="0" dy="22" stdDeviation="16" flood-color="#28221E" flood-opacity="0.16"/>
+            </filter>
+          </defs>
+
+          <!-- Étoile 3D Violette (Haut Gauche) -->
+          <g class="shape-obj" data-speed="0.04" transform="translate(210, 110)" filter="url(#softShadow)">
+            <g class="float-slow">
+              <rect x="-16" y="-65" width="32" height="130" rx="16" fill="url(#clayPurple)" transform="rotate(15)"/>
+              <rect x="-16" y="-65" width="32" height="130" rx="16" fill="url(#clayPurple)" transform="rotate(75)"/>
+              <rect x="-16" y="-65" width="32" height="130" rx="16" fill="url(#clayPurple)" transform="rotate(135)"/>
+              <circle cx="0" cy="0" r="24" fill="url(#clayPurple)"/>
+            </g>
+          </g>
+
+          <!-- Arche Bleue (Bas Gauche) -->
+          <g class="shape-obj" data-speed="-0.03" transform="translate(110, 360)" filter="url(#softShadow)">
+            <g class="float-med">
+              <rect x="-110" y="-130" width="220" height="260" rx="58" fill="none" stroke="url(#clayBlue)" stroke-width="46"/>
+              <rect x="-55" y="-75" width="110" height="150" rx="32" fill="none" stroke="url(#clayBlue)" stroke-width="32"/>
+            </g>
+          </g>
+
+          <!-- Sphère Corail (Coin Bas Gauche) -->
+          <g class="shape-obj" data-speed="0.05" transform="translate(85, 490)" filter="url(#softShadow)">
+            <circle cx="0" cy="0" r="95" fill="url(#clayCoral)"/>
+            <circle cx="65" cy="-55" r="26" fill="url(#clayCoral)"/>
+          </g>
+
+          <!-- Croix / Jack Jaune 3D (Centre Gauche) -->
+          <g class="shape-obj" data-speed="-0.045" transform="translate(435, 390)" filter="url(#softShadow)">
+            <g class="float-fast">
+              <rect x="-24" y="-92" width="48" height="184" rx="24" fill="url(#clayYellow)" transform="rotate(-28)"/>
+              <rect x="-24" y="-92" width="48" height="184" rx="24" fill="url(#clayYellow)" transform="rotate(32)"/>
+              <rect x="-24" y="-92" width="48" height="184" rx="24" fill="url(#clayYellow)" transform="rotate(92)"/>
+              <circle cx="0" cy="0" r="34" fill="url(#clayYellow)"/>
+            </g>
+          </g>
+
+          <!-- Dôme Vert Menthe (Centre) -->
+          <g class="shape-obj" data-speed="0.025" transform="translate(615, 465)" filter="url(#softShadow)">
+            <ellipse cx="0" cy="20" rx="145" ry="95" fill="url(#clayMint)"/>
+            <ellipse cx="0" cy="-25" rx="85" ry="52" fill="url(#clayMint)"/>
+            <ellipse cx="0" cy="-32" rx="34" ry="18" fill="#467A59"/>
+          </g>
+
+          <!-- Sculpture Rose Corail (Centre Droit) -->
+          <g class="shape-obj" data-speed="-0.035" transform="translate(865, 435)" filter="url(#softShadow)">
+            <g class="float-slow">
+              <circle cx="0" cy="15" r="115" fill="url(#clayPink)"/>
+              <rect x="-140" y="-10" width="280" height="54" rx="27" fill="url(#clayPink)" transform="rotate(-12)"/>
+              <ellipse cx="-14" cy="-95" rx="44" ry="26" fill="url(#clayPink)"/>
+              <ellipse cx="-14" cy="-98" rx="20" ry="10" fill="#8C314E"/>
+            </g>
+          </g>
+
+          <!-- Anneau Jaune + Tore Violet + Grappe Menthe (Droite) -->
+          <g class="shape-obj" data-speed="0.045" transform="translate(1135, 330)" filter="url(#softShadow)">
+            <ellipse cx="0" cy="55" rx="125" ry="52" fill="none" stroke="url(#clayYellow)" stroke-width="34"/>
+            <g class="float-med" transform="translate(25, -75)">
+              <ellipse cx="0" cy="0" rx="68" ry="34" fill="none" stroke="url(#clayPurple)" stroke-width="28"/>
+              <circle cx="-18" cy="-42" r="20" fill="url(#clayMint)"/>
+              <circle cx="18" cy="-40" r="20" fill="url(#clayMint)"/>
+              <circle cx="0" cy="-62" r="22" fill="url(#clayMint)"/>
+              <circle cx="0" cy="-28" r="22" fill="url(#clayMint)"/>
+            </g>
+          </g>
+
+          <!-- Étoile Citron Vert (Haut Droite) -->
+          <g class="shape-obj" data-speed="-0.05" transform="translate(1335, 165)" filter="url(#softShadow)">
+            <g class="float-fast">
+              <rect x="-20" y="-85" width="40" height="170" rx="20" fill="url(#clayLime)" transform="rotate(-12)"/>
+              <rect x="-20" y="-85" width="40" height="170" rx="20" fill="url(#clayLime)" transform="rotate(48)"/>
+              <rect x="-20" y="-85" width="40" height="170" rx="20" fill="url(#clayLime)" transform="rotate(108)"/>
+              <circle cx="0" cy="0" r="28" fill="url(#clayLime)"/>
+            </g>
+          </g>
+
+          <!-- Bloc Bleu Cannelé (Bas Droite) -->
+          <g class="shape-obj" data-speed="0.03" transform="translate(1310, 445)" filter="url(#softShadow)">
+            <rect x="-110" y="-110" width="220" height="220" rx="44" fill="url(#clayBlue)" transform="rotate(14)"/>
+            <rect x="-75" y="-135" width="150" height="150" rx="34" fill="url(#clayBlue)" transform="rotate(14)"/>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <!-- BANDEAU DÉFILANT (Marquee fluide) -->
+    <div class="marquee-wrap" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Sites sur mesure</span><i>✦</i>
+        <span>Automatisations Make</span><i>✦</i>
+        <span>Design &amp; Animations</span><i>✦</i>
+        <span>Devis instantanés</span><i>✦</i>
+        <span>Réservations 24/7</span><i>✦</i>
+        <span>Relances clients</span><i>✦</i>
+        <span>Sites sur mesure</span><i>✦</i>
+        <span>Automatisations Make</span><i>✦</i>
+        <span>Design &amp; Animations</span><i>✦</i>
+        <span>Devis instantanés</span><i>✦</i>
+        <span>Réservations 24/7</span><i>✦</i>
+        <span>Relances clients</span><i>✦</i>
       </div>
     </div>
-  </div>
 
-  <div class="marq" aria-hidden="true"><div><span>Devis</span><span>Réservations</span><span>Factures</span><span>Relances</span><span>Rappels</span><span>Avis clients</span><span>Devis</span><span>Réservations</span><span>Factures</span><span>Relances</span><span>Rappels</span><span>Avis clients</span></div></div>
-
-  <section class="wrap block" id="services">
-    <h2>Tout ce qu’il faut pour que votre site travaille pour vous</h2>
-    <div class="bento">
-      <article class="c-blue">
-        <h3>Un site codé sur mesure</h3>
-        <p>Rapide, clair, adapté au téléphone et prêt pour Google. Chaque site est codé de A à Z pour vous : vous validez la maquette, on s’occupe du reste, hébergement compris.</p>
-        <div class="mini" aria-hidden="true"><i></i><i></i><i></i></div>
-      </article>
-      <article class="c-black">
-        <h3>Des automatisations utiles</h3>
-        <p>Une demande arrive : elle est rangée, le client reçoit une réponse, vous êtes prévenu.</p>
-        <div class="nodes" aria-hidden="true"><span>Site</span><b></b><span>Fiche</span><b></b><span>E-mail</span></div>
-      </article>
-      <article class="c-gray">
-        <h3>Un suivi chaque mois</h3>
-        <p>On vérifie que tout fonctionne, on corrige, on fait évoluer le site. Un point mensuel pour décider de la suite.</p>
-      </article>
-    </div>
-  </section>
-
-  <section class="wrap block" id="projets">
-    <h2>Projets</h2>
-    <p class="sub">Un exemple d’automatisation et deux sites de démonstration.</p>
-    <div class="proj">
-      <article>
-        <div class="shot s-reno" aria-hidden="true"><div class="sb"><i></i><i></i><i></i></div><div class="sc"><b>IdeeRenov</b><span>Demandez votre devis rénovation</span><em></em></div></div>
-        <h3>IdeeRenov</h3><p class="tag">Site de demandes de devis, automatisé</p>
-        <p>Le formulaire remplit une base de suivi (état, nom, téléphone, e-mail, code postal, type de projet) puis envoie un e-mail de notification.</p>
-      </article>
-      <article>
-        <div class="shot s-tcg" aria-hidden="true"><div class="sb"><i></i><i></i><i></i></div><div class="sc"><b>Lorano TCG</b><span>Pokémon · One Piece</span><em></em></div></div>
-        <h3>Lorano TCG</h3><p class="tag">Boutique en ligne, démonstration</p>
-        <p>ETB, displays, boosters, cartes à l’unité et rachat de cartes.</p>
-      </article>
-      <article>
-        <div class="shot s-spa" aria-hidden="true"><div class="sb"><i></i><i></i><i></i></div><div class="sc"><b>Spa &amp; massages</b><span>Soins sur rendez-vous</span><em></em></div></div>
-        <h3>Site de spa</h3><p class="tag">Site vitrine, démonstration</p>
-        <p>Une page d’accueil sobre en beige et vert olive qui met les soins en valeur.</p>
-      </article>
-    </div>
-  </section>
-
-  <section class="dark" id="methode">
-    <div class="wrap block">
-      <h2>Une méthode simple, la même à chaque projet</h2>
-      <p class="sub">Vous savez toujours où en est le projet. Ce qu’on attend de vous : en général, rien.</p>
-      <ol class="steps">
-        <li><span>1</span><h3>Cadrage</h3><p>Objectifs, clients, tâches à automatiser. Vous recevez un devis avec périmètre et délai.</p></li>
-        <li><span>2</span><h3>Maquette</h3><p>On code votre site et on vous l’envoie comme exemple. Vous n’avez qu’à le regarder.</p></li>
-        <li><span>3</span><h3>Retouches</h3><p>Un élément ne vous plaît pas ? On le modifie et on vous renvoie la nouvelle version.</p></li>
-        <li><span>4</span><h3>Automatisations</h3><p>Une fois le site validé, elles sont branchées à vos outils et testées.</p></li>
-        <li><span>5</span><h3>Mise en ligne</h3><p>On vous aide à choisir l’hébergement et on publie, sans manipulation de votre part.</p></li>
-      </ol>
-    </div>
-  </section>
-
-  <section class="wrap block faq-wrap" id="faq">
-    <div><h2>Questions fréquentes</h2><p class="sub">Une autre question ? Posez-la pendant l’appel.</p></div>
-    <div class="faq">
-      <details><summary>Combien de temps faut-il pour créer un site ?</summary><p>En général de 2 à 6 semaines pour un site vitrine, selon le nombre de pages et la rapidité de vos retours. Le délai est écrit dans le devis.</p></details>
-      <details><summary>Dois-je apprendre à utiliser des outils ?</summary><p>Non. On construit tout et on fait les retouches pour vous. Aucune formation à suivre.</p></details>
-      <details><summary>Quel est le prix ?</summary><p>Il dépend du nombre de pages et d’automatisations. Vous recevez un devis clair après l’appel, avant tout engagement.</p></details>
-      <details><summary>Y a-t-il des frais en plus du devis ?</summary><p>L’hébergement et certains outils d’automatisation peuvent avoir un abonnement. Ces coûts sont précisés avant que vous vous engagiez.</p></details>
-      <details><summary>Que deviennent les données de mes clients ?</summary><p>Elles ne sont transmises qu’aux outils que vous avez choisis. On limite les accès au nécessaire et on vous explique où elles circulent, ce qui vous aide à respecter le RGPD.</p></details>
-    </div>
-  </section>
-
-  <section class="wrap" id="contact">
-    <div class="cta">
-      <div>
-        <h2>Parlons de votre site</h2>
-        <p>Un appel de 30 minutes pour regarder votre activité et vos tâches répétitives. Réponse sous 24 h ouvrées.</p>
-        <p class="mail">Ou écrivez à <a href="mailto:contact@lorano.fr">contact@lorano.fr</a></p>
+    <!-- SECTION 2 : EXPERTISES (Bento moderne & interactif) -->
+    <section class="section container" id="services">
+      <div class="section-head reveal-scroll">
+        <span class="eyebrow">Ce que nous créons</span>
+        <h2>Un site qui séduit.<br>Des outils qui travaillent.</h2>
+        <p>Fini les sites vitrines qui dorment. Nous associons une direction artistique forte à des workflows automatisés.</p>
       </div>
-      <form id="form" novalidate>
-        <label>Votre nom<input name="nom" autocomplete="name" required></label>
-        <label>Votre e-mail<input name="email" type="email" autocomplete="email" required></label>
-        <label>Votre besoin<select name="besoin"><option>Un site web</option><option>Des automatisations</option><option>Les deux</option><option>Je ne sais pas encore</option></select></label>
-        <label>Quelques mots sur votre activité<textarea name="message" rows="3"></textarea></label>
-        <button class="btn" type="submit">Envoyer ma demande</button>
-        <p class="status" id="status" role="status"></p>
-      </form>
-    </div>
-  </section>
-</main>
 
-<footer class="wrap foot">
-  <a class="brand" href="#top" aria-label="Lorano, haut de page"><span class="mk">L</span>Lorano</a>
-  <p>Sites web sur mesure et automatisations pour petites entreprises.</p>
-  <p>© 2026 Lorano · <a href="mailto:contact@lorano.fr">contact@lorano.fr</a></p>
-</footer>
-<script src="script.js"></script>
+      <div class="bento-grid">
+        <!-- Carte 1 : Création Web -->
+        <article class="bento-card card-cream reveal-scroll" style="--delay:0.05s">
+          <div class="card-tag" style="background:#EAE5FF;color:#5B46D6;">01 · Design &amp; Code</div>
+          <h3>Sites web sur mesure &amp; animés</h3>
+          <p>Codés de A à Z en HTML, CSS et JavaScript pour une fluidité maximale, un référencement solide et un rendu mémorable sur mobile comme sur ordinateur.</p>
+          <div class="mock-browser">
+            <div class="mock-bar"><span></span><span></span><span></span></div>
+            <div class="mock-body">
+              <div class="mock-pill">Score Performance · 99/100</div>
+              <div class="mock-lines"><i></i><i></i></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Carte 2 : Automatisations -->
+        <article class="bento-card card-dark reveal-scroll" style="--delay:0.15s">
+          <div class="card-tag" style="background:rgba(184,211,88,0.18);color:#D9EC8A;">02 · Zéro tâche répétitive</div>
+          <h3>Automatisations invisibles</h3>
+          <p>Un prospect remplit votre formulaire : sa fiche client est créée, il reçoit son devis ou sa confirmation, et vous êtes notifié instantanément.</p>
+          <div class="workflow-pills">
+            <div class="wf-step"><span>Formulaire</span> <small>Reçu</small></div>
+            <div class="wf-arrow">→</div>
+            <div class="wf-step active"><span>Notion / CRM</span> <small>Classé</small></div>
+            <div class="wf-arrow">→</div>
+            <div class="wf-step"><span>E-mail / SMS</span> <small>Envoyé</small></div>
+          </div>
+        </article>
+
+        <!-- Carte 3 : Suivi -->
+        <article class="bento-card card-pastel reveal-scroll" style="--delay:0.25s">
+          <div class="card-tag" style="background:#FFF;color:#18181B;">03 · Sérénité</div>
+          <h3>Maintenance &amp; évolutions</h3>
+          <p>Hébergement, sécurité, mises à jour et ajustements mensuels : vous restez concentré sur votre métier, on veille sur le reste.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 3 : PROJETS / RÉALISATIONS -->
+    <section class="section container" id="projets">
+      <div class="section-head reveal-scroll">
+        <span class="eyebrow">Portfolio</span>
+        <h2>Des univers pensés pour convertir</h2>
+        <p>Chaque activité mérite une identité propre, loin des modèles génériques.</p>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card reveal-scroll" style="--delay:0.05s">
+          <div class="project-visual vis-spa">
+            <div class="vis-badge">Site Vitrine &amp; Réservation</div>
+            <div class="vis-card">
+              <strong>La Villa Clémenceau</strong>
+              <span>Spa &amp; soins sur mesure · Bordeaux</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>La Villa Clémenceau</h3>
+            <p>Refonte haut de gamme en tons beige minéral et vert olive avec parcours de réservation fluide et mise en valeur des soins.</p>
+          </div>
+        </article>
+
+        <article class="project-card reveal-scroll" style="--delay:0.15s">
+          <div class="project-visual vis-reno">
+            <div class="vis-badge">Acquisition &amp; Automatisation</div>
+            <div class="vis-card">
+              <strong>IdeeRenov</strong>
+              <span>Devis rénovation automatisés</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>IdeeRenov</h3>
+            <p>Tunnel de demande de devis connecté à une base de suivi client avec qualification automatique et notification immédiate.</p>
+          </div>
+        </article>
+
+        <article class="project-card reveal-scroll" style="--delay:0.25s">
+          <div class="project-visual vis-tcg">
+            <div class="vis-badge">E-Commerce &amp; Catalogue</div>
+            <div class="vis-card">
+              <strong>Lorano TCG</strong>
+              <span>Pokémon · One Piece · Rachat</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Lorano TCG</h3>
+            <p>Boutique dédiée aux cartes à collectionner (ETB, displays, boosters) avec interface sombre contrastée et filtrage rapide.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 4 : MÉTHODE (Timeline au scroll) -->
+    <section class="section dark-band" id="methode">
+      <div class="container">
+        <div class="section-head light reveal-scroll">
+          <span class="eyebrow">Accompagnement clé en main</span>
+          <h2>De l'idée à la mise en ligne, sans friction</h2>
+          <p>Un processus clair en 4 étapes où vous validez l'essentiel sans jamais toucher à la technique.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-item reveal-scroll" style="--delay:0.05s">
+            <span class="step-num">01</span>
+            <h3>Cadrage &amp; Stratégie</h3>
+            <p>Appel de 30 min pour comprendre vos objectifs, vos clients et identifier les tâches à automatiser.</p>
+          </div>
+          <div class="step-item reveal-scroll" style="--delay:0.15s">
+            <span class="step-num">02</span>
+            <h3>Design &amp; Prototype</h3>
+            <p>Création d'une maquette sur mesure animée. Vous testez le rendu réel avant même le lancement.</p>
+          </div>
+          <div class="step-item reveal-scroll" style="--delay:0.25s">
+            <span class="step-num">03</span>
+            <h3>Connexions &amp; Tests</h3>
+            <p>Branchement de vos formulaires, e-mails automatiques, CRM et agendas avec tests complets.</p>
+          </div>
+          <div class="step-item reveal-scroll" style="--delay:0.35s">
+            <span class="step-num">04</span>
+            <h3>Mise en ligne</h3>
+            <p>Déploiement sécurisé sur votre nom de domaine, optimisation SEO et suivi mensuel.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5 : FAQ -->
+    <section class="section container faq-layout" id="faq">
+      <div class="faq-intro reveal-scroll">
+        <span class="eyebrow">Questions fréquentes</span>
+        <h2>Tout ce qu'il faut savoir</h2>
+        <p>Une question spécifique sur votre projet ? Parlons-en directement lors de l'appel découverte.</p>
+      </div>
+
+      <div class="faq-list reveal-scroll" style="--delay:0.1s">
+        <details>
+          <summary>Combien de temps faut-il pour créer mon site ?</summary>
+          <p>Comptez entre 2 et 5 semaines selon l'ampleur du site et le nombre d'automatisations souhaitées. Le planning précis est fixé dès le devis.</p>
+        </details>
+        <details>
+          <summary>Dois-je maîtriser des outils techniques ?</summary>
+          <p>Aucune compétence technique n'est requise. Nous concevons, codons et configurons tout pour vous, avec une prise en main ultra simple.</p>
+        </details>
+        <details>
+          <summary>Quels sont les tarifs d'un accompagnement ?</summary>
+          <p>Chaque projet est chiffré sur mesure après notre premier échange selon vos pages et vos besoins d'automatisation, sans mauvaise surprise.</p>
+        </details>
+        <details>
+          <summary>Le site sera-t-il bien référencé sur Google ?</summary>
+          <p>Oui : code propre, temps de chargement instantané, structure sémantique optimisée et affichage parfait sur smartphone.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- SECTION 6 : CONTACT / CTA -->
+    <section class="section container" id="contact">
+      <div class="cta-box reveal-scroll">
+        <div class="cta-copy">
+          <span class="eyebrow">Prêt à passer au niveau supérieur ?</span>
+          <h2>Créons un site qui donne envie de travailler avec vous.</h2>
+          <p>Réservez votre créneau de 30 minutes ou décrivez votre projet ci-contre. Réponse garantie sous 24 h ouvrées.</p>
+          <a href="mailto:contact@lorano.fr" class="cta-mail">contact@lorano.fr</a>
+        </div>
+
+        <form class="cta-form" id="contactForm" novalidate>
+          <div class="field">
+            <label for="nom">Votre nom</label>
+            <input id="nom" name="nom" type="text" placeholder="Ex : Camille Laurent" required>
+          </div>
+          <div class="field">
+            <label for="email">Votre e-mail</label>
+            <input id="email" name="email" type="email" placeholder="camille@entreprise.fr" required>
+          </div>
+          <div class="field">
+            <label for="besoin">Votre projet</label>
+            <select id="besoin" name="besoin">
+              <option value="site">Création / Refonte de site web</option>
+              <option value="auto">Automatisations sur mesure</option>
+              <option value="complet">Site web + Automatisations</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">Quelques mots sur votre activité</label>
+            <textarea id="message" name="message" rows="3" placeholder="Parlez-nous de votre entreprise et de vos objectifs..."></textarea>
+          </div>
+          <button type="submit" class="btn-pill btn-full">Envoyer ma demande</button>
+          <p class="form-status" id="formStatus" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <div class="footer-left">
+      <span class="logo-text">LORANO</span>
+      <p>Studio de création web &amp; automatisations pour entreprises ambitieuses.</p>
+    </div>
+    <div class="footer-right">
+      <a href="#services">Expertises</a>
+      <a href="#projets">Réalisations</a>
+      <a href="#contact">Contact</a>
+      <span>© 2026 Lorano</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
