@@ -94,7 +94,7 @@ document.addEventListener('DOMContentLoaded', () => {
 // 5. Envoi réel du formulaire vers Google Sheets + Gmail
   const form = document.getElementById('contactForm');
   const statusEl = document.getElementById('formStatus');
-  const SCRIPT_URL = 'COLLE_ICI_TON_URL_GOOGLE_APPS_SCRIPT';
+  const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwL1DSSa_FFSlB-V5Va9P53T-vNlbRSYAXAfIVjJ_i2Nr4lwxyvu6mSHPDMZnzyIMEH6Q/exec';
 
   if (form && statusEl) {
     form.addEventListener('submit', async (e) => {
