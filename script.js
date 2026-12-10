@@ -91,15 +91,19 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
-  // 5. Validation et feedback du formulaire de contact
+// 5. Envoi réel du formulaire vers Google Sheets + Gmail
   const form = document.getElementById('contactForm');
   const statusEl = document.getElementById('formStatus');
+  const SCRIPT_URL = 'COLLE_ICI_TON_URL_GOOGLE_APPS_SCRIPT';
 
   if (form && statusEl) {
-    form.addEventListener('submit', (e) => {
+    form.addEventListener('submit', async (e) => {
       e.preventDefault();
+      const submitBtn = form.querySelector('button[type="submit"]');
       const nom = form.nom.value.trim();
       const email = form.email.value.trim();
+      const besoin = form.besoin.options[form.besoin.selectedIndex].text;
+      const message = form.message.value.trim();
 
       if (!nom || !email || !email.includes('@')) {
         statusEl.style.color = '#C0392B';
@@ -107,9 +111,30 @@ document.addEventListener('DOMContentLoaded', () => {
         return;
       }
 
-      statusEl.style.color = '#466118';
-      statusEl.textContent = `Merci ${nom} ! Votre demande est bien enregistrée, nous vous répondons sous 24 h.`;
-      form.reset();
+      // État de chargement
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Envoi en cours...';
+      statusEl.style.color = '#5E5D5A';
+      statusEl.textContent = '';
+
+      try {
+        // mode: 'no-cors' évite le blocage CORS de Google Apps Script tout en envoyant le JSON
+        await fetch(SCRIPT_URL, {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ nom, email, besoin, message })
+        });
+
+        statusEl.style.color = '#466118';
+        statusEl.textContent = `Merci ${nom} ! Votre demande est enregistrée (un e-mail de confirmation vient de vous être envoyé).`;
+        form.reset();
+      } catch (error) {
+        statusEl.style.color = '#C0392B';
+        statusEl.textContent = 'Une erreur est survenue. Écrivez-nous directement à contact@lorano.fr.';
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Envoyer ma demande';
+      }
     });
   }
-});
