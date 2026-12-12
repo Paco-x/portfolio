@@ -1,6 +1,7 @@
 :root {
-  --bg: #FBF8F3;          /* Fond crème chaud */
-  --ink: #18181B;         /* Noir profond doux */
+  color-scheme: light only;
+  --bg: #FBF8F3;
+  --ink: #18181B;
   --muted: #5E5D5A;
   --line: rgba(24, 24, 27, 0.09);
   --purple: #8B7CFF;
@@ -91,7 +92,6 @@ a {
   justify-content: space-between;
 }
 
-/* Logo sobre + micro-animation au survol */
 .logo {
   display: inline-flex;
   align-items: baseline;
@@ -384,15 +384,7 @@ a {
   color: #8A8884;
 }
 
-.shapes-stage {
-  position: relative;
-  width: 100%;
-  height: clamp(270px, 34vw, 440px);
-  margin-top: -1.5rem;
-  pointer-events: none;
-  z-index: 5;
-}
-
+/* Objets 3D autonomes */
 .shapes-stage {
   position: relative;
   width: 100%;
@@ -588,14 +580,12 @@ a {
   box-shadow: 0 24px 48px rgba(24, 24, 27, 0.09);
 }
 
-/* Carte 1 : Lavande pastel */
 .card-lavender {
   grid-column: span 7;
   background: linear-gradient(145deg, #F3EFFF 0%, #E7E0FF 100%);
   border: 1px solid rgba(139, 124, 255, 0.22);
 }
 
-/* Carte 2 : Sombre + accents citron vert */
 .card-dark {
   grid-column: span 5;
   background: var(--ink);
@@ -606,7 +596,6 @@ a {
   color: #B8B8C2;
 }
 
-/* Carte 3 : Soleil / Pêche pastel */
 .card-sunny {
   grid-column: span 12;
   background: linear-gradient(120deg, #FFF2CC 0%, #FFE2D1 55%, #E7F3D8 100%);
@@ -648,7 +637,6 @@ a {
   margin-bottom: 0.75rem;
 }
 
-/* Mini visuels dans le Bento */
 .mock-browser {
   margin-top: 2rem;
   background: rgba(255, 255, 255, 0.85);
@@ -1113,12 +1101,14 @@ a {
 
 /* ================= ANIMATIONS AU SCROLL ================= */
 .reveal-up {
-  opacity: 0;
-  transform: translateY(24px);
-  animation: fadeUp 0.8s cubic-bezier(0.22, 1, 0.36, 1) var(--d, 0s) forwards;
+  animation: fadeUp 0.8s cubic-bezier(0.22, 1, 0.36, 1) var(--d, 0s) both;
 }
 
 @keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
   to {
     opacity: 1;
     transform: translateY(0);
