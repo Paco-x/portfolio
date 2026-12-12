@@ -87,3 +87,33 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 });
+
+// 5. Animation autonome continue des formes 3D (fluide sur tous les navigateurs)
+  const floatGroups = document.querySelectorAll(
+    '.anim-float-1, .anim-float-2, .anim-float-3, .anim-float-4, .anim-float-5'
+  );
+
+  if (floatGroups.length > 0) {
+    const startTime = performance.now();
+
+    function animateShapes(now) {
+      const t = (now - startTime) / 1000; // temps en secondes
+
+      floatGroups.forEach((el, i) => {
+        const phase = i * 1.3;
+        const speed = 1.1 + (i % 3) * 0.25;
+        const dy = Math.sin(t * speed + phase) * 14;
+        const dx = Math.cos(t * (speed * 0.7) + phase) * 7;
+        const rot = Math.sin(t * (speed * 0.8) + phase) * 8;
+
+        el.setAttribute(
+          'transform',
+          `translate(${dx.toFixed(1)}, ${dy.toFixed(1)}) rotate(${rot.toFixed(1)})`
+        );
+      });
+
+      requestAnimationFrame(animateShapes);
+    }
+
+    requestAnimationFrame(animateShapes);
+  }
