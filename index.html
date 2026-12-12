@@ -92,7 +92,7 @@
         </div>
       </div>
 
-      <!-- Scène d'objets 3D pastel flottants -->
+<!-- Scène d'objets 3D pastel flottants (mouvement autonome continu) -->
       <div class="shapes-stage" id="shapesStage" aria-hidden="true">
         <svg class="shapes-svg" viewBox="0 0 1440 520" preserveAspectRatio="xMidYMax slice">
           <defs>
@@ -136,8 +136,9 @@
             </filter>
           </defs>
 
-          <g class="shape-obj" data-speed="0.04" transform="translate(210, 110)" filter="url(#softShadow)">
-            <g class="float-slow">
+          <!-- Étoile 3D Violette (Haut Gauche) -->
+          <g transform="translate(210, 110)" filter="url(#softShadow)">
+            <g class="anim-float-1">
               <rect x="-16" y="-65" width="32" height="130" rx="16" fill="url(#clayPurple)" transform="rotate(15)"/>
               <rect x="-16" y="-65" width="32" height="130" rx="16" fill="url(#clayPurple)" transform="rotate(75)"/>
               <rect x="-16" y="-65" width="32" height="130" rx="16" fill="url(#clayPurple)" transform="rotate(135)"/>
@@ -145,20 +146,25 @@
             </g>
           </g>
 
-          <g class="shape-obj" data-speed="-0.03" transform="translate(110, 360)" filter="url(#softShadow)">
-            <g class="float-med">
+          <!-- Arche Bleue (Bas Gauche) -->
+          <g transform="translate(110, 360)" filter="url(#softShadow)">
+            <g class="anim-float-2">
               <rect x="-110" y="-130" width="220" height="260" rx="58" fill="none" stroke="url(#clayBlue)" stroke-width="46"/>
               <rect x="-55" y="-75" width="110" height="150" rx="32" fill="none" stroke="url(#clayBlue)" stroke-width="32"/>
             </g>
           </g>
 
-          <g class="shape-obj" data-speed="0.05" transform="translate(85, 490)" filter="url(#softShadow)">
-            <circle cx="0" cy="0" r="95" fill="url(#clayCoral)"/>
-            <circle cx="65" cy="-55" r="26" fill="url(#clayCoral)"/>
+          <!-- Sphère Corail (Coin Bas Gauche) -->
+          <g transform="translate(85, 490)" filter="url(#softShadow)">
+            <g class="anim-float-3">
+              <circle cx="0" cy="0" r="95" fill="url(#clayCoral)"/>
+              <circle cx="65" cy="-55" r="26" fill="url(#clayCoral)"/>
+            </g>
           </g>
 
-          <g class="shape-obj" data-speed="-0.045" transform="translate(435, 390)" filter="url(#softShadow)">
-            <g class="float-fast">
+          <!-- Croix / Jack Jaune 3D (Centre Gauche) -->
+          <g transform="translate(435, 390)" filter="url(#softShadow)">
+            <g class="anim-float-4">
               <rect x="-24" y="-92" width="48" height="184" rx="24" fill="url(#clayYellow)" transform="rotate(-28)"/>
               <rect x="-24" y="-92" width="48" height="184" rx="24" fill="url(#clayYellow)" transform="rotate(32)"/>
               <rect x="-24" y="-92" width="48" height="184" rx="24" fill="url(#clayYellow)" transform="rotate(92)"/>
@@ -166,14 +172,18 @@
             </g>
           </g>
 
-          <g class="shape-obj" data-speed="0.025" transform="translate(615, 465)" filter="url(#softShadow)">
-            <ellipse cx="0" cy="20" rx="145" ry="95" fill="url(#clayMint)"/>
-            <ellipse cx="0" cy="-25" rx="85" ry="52" fill="url(#clayMint)"/>
-            <ellipse cx="0" cy="-32" rx="34" ry="18" fill="#467A59"/>
+          <!-- Dôme Vert Menthe (Centre) -->
+          <g transform="translate(615, 465)" filter="url(#softShadow)">
+            <g class="anim-float-5">
+              <ellipse cx="0" cy="20" rx="145" ry="95" fill="url(#clayMint)"/>
+              <ellipse cx="0" cy="-25" rx="85" ry="52" fill="url(#clayMint)"/>
+              <ellipse cx="0" cy="-32" rx="34" ry="18" fill="#467A59"/>
+            </g>
           </g>
 
-          <g class="shape-obj" data-speed="-0.035" transform="translate(865, 435)" filter="url(#softShadow)">
-            <g class="float-slow">
+          <!-- Sculpture Rose Corail (Centre Droit) -->
+          <g transform="translate(865, 435)" filter="url(#softShadow)">
+            <g class="anim-float-2">
               <circle cx="0" cy="15" r="115" fill="url(#clayPink)"/>
               <rect x="-140" y="-10" width="280" height="54" rx="27" fill="url(#clayPink)" transform="rotate(-12)"/>
               <ellipse cx="-14" cy="-95" rx="44" ry="26" fill="url(#clayPink)"/>
@@ -181,19 +191,23 @@
             </g>
           </g>
 
-          <g class="shape-obj" data-speed="0.045" transform="translate(1135, 330)" filter="url(#softShadow)">
-            <ellipse cx="0" cy="55" rx="125" ry="52" fill="none" stroke="url(#clayYellow)" stroke-width="34"/>
-            <g class="float-med" transform="translate(25, -75)">
-              <ellipse cx="0" cy="0" rx="68" ry="34" fill="none" stroke="url(#clayPurple)" stroke-width="28"/>
-              <circle cx="-18" cy="-42" r="20" fill="url(#clayMint)"/>
-              <circle cx="18" cy="-40" r="20" fill="url(#clayMint)"/>
-              <circle cx="0" cy="-62" r="22" fill="url(#clayMint)"/>
-              <circle cx="0" cy="-28" r="22" fill="url(#clayMint)"/>
+          <!-- Anneau Jaune + Tore Violet + Grappe Menthe (Droite) -->
+          <g transform="translate(1135, 330)" filter="url(#softShadow)">
+            <g class="anim-float-3">
+              <ellipse cx="0" cy="55" rx="125" ry="52" fill="none" stroke="url(#clayYellow)" stroke-width="34"/>
+              <g class="anim-float-1" transform="translate(25, -75)">
+                <ellipse cx="0" cy="0" rx="68" ry="34" fill="none" stroke="url(#clayPurple)" stroke-width="28"/>
+                <circle cx="-18" cy="-42" r="20" fill="url(#clayMint)"/>
+                <circle cx="18" cy="-40" r="20" fill="url(#clayMint)"/>
+                <circle cx="0" cy="-62" r="22" fill="url(#clayMint)"/>
+                <circle cx="0" cy="-28" r="22" fill="url(#clayMint)"/>
+              </g>
             </g>
           </g>
 
-          <g class="shape-obj" data-speed="-0.05" transform="translate(1335, 165)" filter="url(#softShadow)">
-            <g class="float-fast">
+          <!-- Étoile Citron Vert (Haut Droite) -->
+          <g transform="translate(1335, 165)" filter="url(#softShadow)">
+            <g class="anim-float-4">
               <rect x="-20" y="-85" width="40" height="170" rx="20" fill="url(#clayLime)" transform="rotate(-12)"/>
               <rect x="-20" y="-85" width="40" height="170" rx="20" fill="url(#clayLime)" transform="rotate(48)"/>
               <rect x="-20" y="-85" width="40" height="170" rx="20" fill="url(#clayLime)" transform="rotate(108)"/>
@@ -201,14 +215,16 @@
             </g>
           </g>
 
-          <g class="shape-obj" data-speed="0.03" transform="translate(1310, 445)" filter="url(#softShadow)">
-            <rect x="-110" y="-110" width="220" height="220" rx="44" fill="url(#clayBlue)" transform="rotate(14)"/>
-            <rect x="-75" y="-135" width="150" height="150" rx="34" fill="url(#clayBlue)" transform="rotate(14)"/>
+          <!-- Bloc Bleu Cannelé (Bas Droite) -->
+          <g transform="translate(1310, 445)" filter="url(#softShadow)">
+            <g class="anim-float-5">
+              <rect x="-110" y="-110" width="220" height="220" rx="44" fill="url(#clayBlue)" transform="rotate(14)"/>
+              <rect x="-75" y="-135" width="150" height="150" rx="34" fill="url(#clayBlue)" transform="rotate(14)"/>
+            </g>
           </g>
         </svg>
       </div>
-    </section>
-
+      
     <!-- BANDEAU DÉFILANT -->
     <div class="marquee-wrap" aria-hidden="true">
       <div class="marquee-track">
