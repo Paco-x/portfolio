@@ -393,6 +393,15 @@ a {
   z-index: 5;
 }
 
+.shapes-stage {
+  position: relative;
+  width: 100%;
+  height: clamp(270px, 34vw, 440px);
+  margin-top: -1.5rem;
+  pointer-events: none;
+  z-index: 5;
+}
+
 .shapes-svg {
   width: 100%;
   height: 100%;
@@ -400,18 +409,45 @@ a {
   overflow: visible;
 }
 
-.shape-obj {
-  transition: transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1);
+.anim-float-1,
+.anim-float-2,
+.anim-float-3,
+.anim-float-4,
+.anim-float-5 {
+  transform-box: fill-box;
+  transform-origin: center;
   will-change: transform;
 }
 
-.float-slow { animation: floatY 7s ease-in-out infinite; }
-.float-med  { animation: floatY 5.5s ease-in-out infinite 0.8s; }
-.float-fast { animation: floatY 4.5s ease-in-out infinite 1.5s; }
+.anim-float-1 { animation: driftA 6.5s ease-in-out infinite; }
+.anim-float-2 { animation: driftB 8s ease-in-out infinite 0.6s; }
+.anim-float-3 { animation: driftC 7.2s ease-in-out infinite 1.2s; }
+.anim-float-4 { animation: driftD 6.8s ease-in-out infinite 0.3s; }
+.anim-float-5 { animation: driftE 8.5s ease-in-out infinite 1.5s; }
 
-@keyframes floatY {
-  0%, 100% { transform: translateY(0px) rotate(0deg); }
-  50% { transform: translateY(-14px) rotate(3deg); }
+@keyframes driftA {
+  0%, 100% { transform: translate(0px, 0px) rotate(0deg); }
+  50%      { transform: translate(8px, -18px) rotate(12deg); }
+}
+
+@keyframes driftB {
+  0%, 100% { transform: translate(0px, 0px) rotate(0deg); }
+  50%      { transform: translate(-10px, -15px) rotate(-5deg); }
+}
+
+@keyframes driftC {
+  0%, 100% { transform: translate(0px, 0px) scale(1); }
+  50%      { transform: translate(6px, -14px) scale(1.03); }
+}
+
+@keyframes driftD {
+  0%, 100% { transform: translate(0px, 0px) rotate(0deg); }
+  50%      { transform: translate(-8px, -20px) rotate(-14deg); }
+}
+
+@keyframes driftE {
+  0%, 100% { transform: translate(0px, 0px) rotate(0deg); }
+  50%      { transform: translate(7px, -12px) rotate(4deg); }
 }
 
 /* ================= MARQUEE ================= */
