@@ -2,7 +2,9 @@ document.addEventListener('DOMContentLoaded', () => {
   // 1. Navbar dynamique au scroll
   const navbar = document.querySelector('.navbar');
   const handleNavbar = () => {
-    navbar.classList.toggle('scrolled', window.scrollY > 24);
+    if (navbar) {
+      navbar.classList.toggle('scrolled', window.scrollY > 24);
+    }
   };
   handleNavbar();
   window.addEventListener('scroll', handleNavbar, { passive: true });
@@ -86,30 +88,32 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
   }
-});
 
-// 5. Animation autonome continue des formes 3D (fluide sur tous les navigateurs)
+  // 5. Animation autonome continue des formes 3D
   const floatGroups = document.querySelectorAll(
     '.anim-float-1, .anim-float-2, .anim-float-3, .anim-float-4, .anim-float-5'
   );
 
   if (floatGroups.length > 0) {
+    const items = Array.from(floatGroups).map((el, i) => ({
+      el,
+      baseTransform: el.getAttribute('transform') || '',
+      phase: i * 1.3,
+      speed: 1.1 + (i % 3) * 0.25
+    }));
+
     const startTime = performance.now();
 
     function animateShapes(now) {
-      const t = (now - startTime) / 1000; // temps en secondes
+      const t = (now - startTime) / 1000;
 
-      floatGroups.forEach((el, i) => {
-        const phase = i * 1.3;
-        const speed = 1.1 + (i % 3) * 0.25;
+      items.forEach(({ el, baseTransform, phase, speed }) => {
         const dy = Math.sin(t * speed + phase) * 14;
         const dx = Math.cos(t * (speed * 0.7) + phase) * 7;
         const rot = Math.sin(t * (speed * 0.8) + phase) * 8;
+        const anim = `translate(${dx.toFixed(1)}, ${dy.toFixed(1)}) rotate(${rot.toFixed(1)})`;
 
-        el.setAttribute(
-          'transform',
-          `translate(${dx.toFixed(1)}, ${dy.toFixed(1)}) rotate(${rot.toFixed(1)})`
-        );
+        el.setAttribute('transform', baseTransform ? `${baseTransform} ${anim}` : anim);
       });
 
       requestAnimationFrame(animateShapes);
@@ -117,3 +121,4 @@ document.addEventListener('DOMContentLoaded', () => {
 
     requestAnimationFrame(animateShapes);
   }
+});
